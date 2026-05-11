@@ -43,8 +43,9 @@ import {
 import { 
   executeAction,
   executeTextAction,
-  findElementByText
+
 } from '../core/action-engine.js';
+import { findElementByText } from '../core/dom-analyzer.js';
 
 // ===== Clase WebAgentWidget =====
 // Para soportar multiples instancias

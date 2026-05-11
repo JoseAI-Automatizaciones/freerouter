@@ -166,7 +166,7 @@ export function isSafeSelector(selector) {
       const regexPattern = pattern
         .replace(/[.+?^${}()|\\]/g, '\\$&') // Escapar caracteres regex
         .replace(/\*/g, '.*') // * significa "cualquier texto"
-        .replace(/\\[/g, '[') // Des-escapar [
+        .replace(/\x5B/g, '[') // Des-escapar [
         .replace(/\\]/g, ']'); // Des-escapar ]
       
       const regex = new RegExp(regexPattern, 'i');
